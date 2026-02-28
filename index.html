@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineStream | Ultra HD Movies & Anime</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;900&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">Cine<span>Stream</span></a>
+            <div class="search-bar">
+                <input type="text" placeholder="Search movies, anime, creators...">
+            </div>
+            <div class="nav-links">
+                <a href="index.html" class="active">Home</a>
+                <a href="ceo.html">The CEO</a>
+                <button class="login-btn">Login</button>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 id="hero-title">Demon Slayer: 4K Ultra</h1>
+            <p>Experience the breathing styles like never before in stunning 4K resolution. Direct access to the
+                cinematic masterpiece.</p>
+            <div class="hero-buttons" style="display: flex; gap: 1.5rem;">
+                <button class="btn" style="background: white; color: black;"
+                    onclick="window.location.href='player.html?video=demonslayer'">Watch Now</button>
+                <button class="btn" style="background: rgba(255,255,255,0.1); color: white;">Add to List</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="video-grid">
+            <div class="video-card" onclick="window.location.href='player.html?title=Demon Slayer 4K Special'">
+                <div class="thumbnail">
+                    <img src="https://images.unsplash.com/photo-1541562232579-512a21360020?q=80&w=800"
+                        alt="Demon Slayer">
+                </div>
+                <div class="card-body">
+                    <h3>Demon Slayer: Mugen Train (4K)</h3>
+                    <p style="color: var(--text-dim); font-size: 0.9rem;">Anime • 10s Highlight • 4K UHD</p>
+                </div>
+            </div>
+            <div class="video-card">
+                <div class="thumbnail">
+                    <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?q=80&w=800"
+                        alt="Interstellar">
+                </div>
+                <div class="card-body">
+                    <h3>Interstellar</h3>
+                    <p style="color: var(--text-dim); font-size: 0.9rem;">Sci-Fi • 2h 49m</p>
+                </div>
+            </div>
+            <div class="video-card">
+                <div class="thumbnail">
+                    <img src="https://images.unsplash.com/photo-1578632738980-43314a5b4631?q=80&w=800"
+                        alt="Spirited Away">
+                </div>
+                <div class="card-body">
+                    <h3>Spirited Away</h3>
+                    <p style="color: var(--text-dim); font-size: 0.9rem;">Classic • 2h 05m</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="logo" style="font-size: 2rem;">Cine<span>Stream</span></div>
+        <p style="color: var(--text-dim); margin-top: 1rem;">Experience cinema without limits. No login required to
+            enter.</p>
+        <div class="contact-info">
+            Contact Us: 9827610817
+        </div>
+        <p style="color: var(--text-dim); margin-top: 2rem; font-size: 0.8rem;">&copy; 2026 CineStream. All rights
+            reserved.</p>
+    </footer>
+
+    <script src="app.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>
